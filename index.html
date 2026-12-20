@@ -3,17 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PDF专业版 隐私政策</title>
+<title>PDF专业版 隐私政策 | PDF Pro Privacy Policy</title>
 <style>
   body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #24292f; line-height: 1.7; }
   h1 { font-size: 1.6em; } h2 { font-size: 1.2em; margin-top: 1.8em; border-bottom: 1px solid #eaecef; padding-bottom: 6px; }
   .meta { color: #6a737d; font-size: 0.9em; }
   table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid #eaecef; padding: 8px; text-align: left; }
+  hr { border: 0; border-top: 1px solid #eaecef; margin: 2.4em 0; }
 </style>
 </head>
 <body>
 <h1>PDF专业版 隐私政策</h1>
-<p class="meta">最后更新：2026-09-17</p>
+<p class="meta">最后更新：2026-12-21<br>
+适用应用：PDF专业版 / PDF Pro — Offline PDF Suite（Android，包名 com.x52n.pdfprofessional）</p>
 
 <p>PDF专业版（以下简称"本应用"）是一款本地优先的 PDF 阅读与整理工具。我们非常重视你的隐私，本政策说明本应用如何处理数据。</p>
 
@@ -22,7 +24,7 @@
 <ul>
   <li>不要求注册账号，不索取手机号、邮箱等联系方式；</li>
   <li>不含广告 SDK、分析统计 SDK、崩溃上报 SDK；</li>
-  <li>不申请网络权限（应用未声明 INTERNET 权限），技术上无法联网发送任何数据；</li>
+  <li>应用未声明网络访问权限（Android <code>INTERNET</code> 权限），系统会拒绝本应用的一切联网请求，应用及其内置组件在技术上都无法上传任何数据；</li>
   <li>不读取通讯录、位置、通话记录等任何敏感信息。</li>
 </ul>
 
@@ -31,26 +33,70 @@
   <li>你导入的 PDF 与编辑结果仅保存在你的设备本地（应用专属目录或你通过系统文件选择器指定的位置）；</li>
   <li>阅读进度、书签、标签、阅读偏好以本地配置形式保存在设备上；</li>
   <li>OCR（文字识别）使用随应用内置的离线模型，在你的设备上完成，识别文本的缓存也仅保存在设备本地；</li>
-  <li>卸载应用即删除上述全部本地数据（你保存在系统目录中的导出文件除外）。</li>
+  <li>卸载应用即删除上述全部本地数据（你保存在系统目录中的导出文件除外）；</li>
+  <li>如果你在系统设置中开启了备份或设备迁移，Android 系统可能把应用偏好（书库列表、阅读进度等元数据，<strong>不包含 PDF 文件本身</strong>）备份到你自己的 Google 账号。该备份由 Android 系统管理，我们无法访问。</li>
 </ul>
 
 <h2>三、权限说明</h2>
 <table>
   <tr><th>权限</th><th>用途</th><th>是否必需</th></tr>
   <tr><td>相机</td><td>扫描文档拍摄</td><td>可选（不授权仍可使用其他全部功能）</td></tr>
+  <tr><td>网络连接状态<br><small>ACCESS_NETWORK_STATE</small></td><td>由内置文字识别组件的清单带入，仅用于读取设备是否联网。它不允许发送数据；本应用没有网络访问权限。</td><td>随组件引入</td></tr>
   <tr><td>系统文件选择器</td><td>导入/导出 PDF</td><td>通过系统选择器交互，无需存储权限</td></tr>
 </table>
 
 <h2>四、第三方组件</h2>
-<p>本应用使用的开源组件（pdfbox-android、AndroidX/Jetpack Compose、ML Kit 端上识别库、CameraX）均在你的设备本地运行，不会向其开发方传输你的文档或个人信息。</p>
+<p>本应用使用的组件（pdfbox-android、AndroidX / Jetpack Compose、CameraX，以及 Google ML Kit 端上文字识别，其模型随应用内置）均在你设备本地运行，不会向其开发方传输你的文档或个人信息。</p>
+<p>需要说明的是：ML Kit 文字识别组件的默认清单带有网络访问权限，并可能尝试上报匿名的 API 使用统计（如调用次数、耗时、应用与系统版本、设备信息，<strong>不含任何文档内容或图片</strong>）。本应用已从安装包中移除该网络访问权限，Android 系统会拦截此类上报，因此不会有数据离开你的设备。</p>
 
 <h2>五、儿童隐私</h2>
-<p>本应用不面向 14 周岁以下儿童收集任何数据（也不收集任何人的数据）。</p>
+<p>本应用并非面向未满 13 周岁的儿童设计，也不会从任何人（包括儿童）处收集数据。</p>
 
 <h2>六、政策更新</h2>
-<p>如未来版本引入需要联网的功能（当前没有），我们将在更新说明与本政策中显著告知，并提供关闭入口。</p>
+<p>如未来版本改变数据处理方式（例如引入需要联网的功能——当前没有），我们将在更新说明与本政策中显著告知。</p>
 
 <h2>七、联系我们</h2>
-<p>如对本政策有任何疑问，可通过应用商店页面提供的联系方式与我们联系。</p>
+<p>如对本政策有任何疑问，可通过应用商店页面提供的联系方式与我们联系，或发送邮件至 <a href="mailto:qinguoliang1988@gmail.com">qinguoliang1988@gmail.com</a>。</p>
+
+<hr>
+
+<h1>PDF Pro — Privacy Policy (English)</h1>
+<p class="meta">Last updated: 2026-12-21<br>
+Applies to: PDF专业版 / PDF Pro — Offline PDF Suite (Android, package name com.x52n.pdfprofessional)</p>
+
+<p>PDF Pro is a local-first PDF reader and organizer. This policy explains how the app handles your data.</p>
+
+<h2>1. Data we collect</h2>
+<p><strong>None.</strong> The app requires no account and asks for no phone number, email address or other contact details. It contains no advertising, analytics or crash-reporting SDKs, and it does not read contacts, location or call logs. The app does not declare the Android <code>INTERNET</code> permission, so the system rejects every network request the app or any of its bundled components makes. Nothing can be uploaded.</p>
+
+<h2>2. How data is stored</h2>
+<ul>
+  <li>PDFs you import and the results of your edits stay on your device (in the app's private storage or in a location you pick with the system file picker).</li>
+  <li>Reading position, bookmarks, tags and preferences are stored locally on the device.</li>
+  <li>OCR (text recognition) uses offline models bundled with the app and runs entirely on your device; the recognized-text cache is also kept locally.</li>
+  <li>Uninstalling the app deletes all of the above local data (except copies you exported to shared storage).</li>
+  <li>If you have enabled backup or device migration in your system settings, Android may back up app preferences (metadata such as your library list and reading position — <strong>never the PDF files themselves</strong>) to your own Google account. That backup is managed by Android; we have no access to it.</li>
+</ul>
+
+<h2>3. Permissions</h2>
+<table>
+  <tr><th>Permission</th><th>Purpose</th><th>Required?</th></tr>
+  <tr><td>Camera</td><td>Capturing pages when scanning documents</td><td>Optional (everything else works without it)</td></tr>
+  <tr><td>Network state<br><small>ACCESS_NETWORK_STATE</small></td><td>Added by the manifest of the built-in text-recognition component; only reads whether the device is online. It cannot send any data — the app has no network-access permission.</td><td>Bundled with a component</td></tr>
+  <tr><td>System file picker</td><td>Importing / exporting PDFs</td><td>No storage permission needed</td></tr>
+</table>
+
+<h2>4. Third-party components</h2>
+<p>The components the app uses (pdfbox-android, AndroidX / Jetpack Compose, CameraX, and Google ML Kit on-device text recognition with bundled models) run locally on your device and never send your documents or personal information to their vendors.</p>
+<p>Note: the default manifest of the ML Kit text-recognition component declares network access and may attempt to report anonymous API usage statistics (such as call counts, latency, app and OS versions, and device information — <strong>never document content or images</strong>). This app removes that network-access permission, so Android blocks any such report. No data leaves your device.</p>
+
+<h2>5. Children's privacy</h2>
+<p>The app is not designed for children under 13, and it does not collect data from anyone, including children.</p>
+
+<h2>6. Changes to this policy</h2>
+<p>If a future version changes how data is handled (for example by introducing a feature that requires network access — there is none today), we will state this clearly in the release notes and in this policy.</p>
+
+<h2>7. Contact</h2>
+<p>Questions about this policy can be sent to <a href="mailto:qinguoliang1988@gmail.com">qinguoliang1988@gmail.com</a>, or through the contact details on the app's store listing.</p>
 </body>
 </html>
